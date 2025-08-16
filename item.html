@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <style>
+        body {
+            background-color: #f8f9fa;
+            font-family: Arial, sans-serif;
+        }
+        .card {
+            max-width: 400px;
+            margin: 2rem auto;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            border: none;
+        }
+        .card img {
+            border-radius: 5px 5px 0 0;
+        }
+        .card-body {
+            text-align: center;
+        }
+        .card-title {
+            font-size: 1.5rem;
+            font-weight: bold;
+        }
+        .card-text {
+            margin: 0.5rem 0;
+        }
+        .price {
+            font-size: 1.2rem;
+            font-weight: bold;
+            color: #28a745;
+        }
+        #footer {
+            padding: 50px;
+            display: flex;
+            flex-direction: row;
+            justify-content: center;
+            align-items: center;
+            gap: 50px;
+            background-color: #f5f3ed;
+            .get{
+                display: flex;
+                flex-direction: column;
+                gap: 10px;
+            }
+        }
+        #footer {
+    background-color: #2c3e50;
+    color: white;
+    padding: 40px 20px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    text-align: left;
+}
+
+.get {
+    flex: 1;
+    min-width: 200px;
+    margin: 10px;
+}
+
+.us {
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+    color: #f39c12;
+}
+
+.about {
+    font-size: 14px;
+    margin-bottom: 8px;
+    cursor: pointer;
+    transition: color 0.3s ease-in-out;
+}
+
+.about:hover {
+    color: #f1c40f;
+}
+
+@media (max-width: 768px) {
+    #footer {
+        flex-direction: column;
+        text-align: center;
+    }
+    .get {
+        margin-bottom: 20px;
+    }
+}
+        .nav-item {
+    list-style: none;
+}
+
+.nav-link {
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+    font-size: 16px;
+    font-weight: bold;
+    padding: 10px 15px;
+    border-radius: 5px;
+    transition: all 0.3s ease-in-out;
+   
+}
+
+.nav-link:hover {
+    
+    color: rgb(255, 255, 255);
+}
+
+.nav-link.active {
+    
+    color: rgb(255, 235, 59);
+}
+
+    </style>
+</head>
+<body onload="loadSpecificItems()">
+    <nav class="navbar navbar-expand-lg bg-body-tertiary bg-primary" data-bs-theme="dark">
+        <div class="container-fluid">
+            <a class="navbar-brand m-2" href="#"><img
+                src="./LOGO 1.png"
+                alt="" width="160px" height="90px"></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav">
+                    <li class="nav-item m-2">
+                        <a class="nav-link active " aria-current="page" href="./index.html">Home</a>
+                    </li>
+                    <li class="nav-item m-2">
+                        <a class="nav-link" href="./pro.html">Menu</a>
+                    </li>
+                    <li class="nav-item m-2">
+                        <a class="nav-link" href="#">About Us</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <div class="container my-5">
+        <div id="row" class="row justify-content-center"></div>
+    </div>
+    <div id="footer">
+        <div class="get">
+            <div class="us"><strong><i class="fas fa-info-circle"></i> Get To Know Us</strong></div>
+            <div class="about"><i class="fas fa-building"></i> About Us</div>
+            <div class="about"><i class="fas fa-book-open"></i> Our Story</div>
+            <div class="about"><i class="fas fa-user-tie"></i> Meet the Chefs</div>
+            <div class="about"><i class="fas fa-briefcase"></i> Careers</div>
+            <div class="about"><i class="fas fa-handshake"></i> Partner with Us</div>
+        </div>
+
+        <div class="get">
+            <div class="us"><strong><i class="fas fa-headset"></i> Customer Support</strong></div>
+            <div class="about"><i class="fas fa-question-circle"></i> FAQs</div>
+            <div class="about"><i class="fas fa-envelope"></i> Contact Us</div>
+            <div class="about"><i class="fas fa-truck"></i> Track Your Order</div>
+            <div class="about"><i class="fas fa-comment-dots"></i> Feedback & Suggestions</div>
+            <div class="about"><i class="fas fa-exclamation-triangle"></i> Report an Issue</div>
+        </div>
+
+        <div class="get">
+            <div class="us"><strong><i class="fas fa-concierge-bell"></i> Our Services</strong></div>
+            <div class="about"><i class="fas fa-shopping-cart"></i> Order Online</div>
+            <div class="about"><i class="fas fa-chair"></i> Table Reservation</div>
+            <div class="about"><i class="fas fa-utensils"></i> Catering Services</div>
+            <div class="about"><i class="fas fa-gift"></i> Gift Cards</div>
+            <div class="about"><i class="fas fa-store"></i> Franchise Opportunities</div>
+        </div>
+
+        <div class="get">
+            <div class="us"><strong><i class="fas fa-file-contract"></i> Policies & Legal</strong></div>
+            <div class="about"><i class="fas fa-shipping-fast"></i> Shipping & Delivery</div>
+            <div class="about"><i class="fas fa-undo-alt"></i> Refund Policy</div>
+            <div class="about"><i class="fas fa-user-secret"></i> Privacy Policy</div>
+            <div class="about"><i class="fas fa-gavel"></i> Terms & Conditions</div>
+        </div>
+
+        <div class="get">
+            <div class="us"><strong><i class="fas fa-envelope-open-text"></i> Subscribe to Our Food-letter!</strong>
+            </div>
+            <div class="about"><i class="fas fa-newspaper"></i> Get the latest recipes, discounts, and food trends
+                delivered to your inbox.</div>
+        </div>
+    </div>
+   
+</body>
+<script>
+    async function loadSpecificItems() {
+        var windows=new URLSearchParams(window.location.search)
+        var id=windows.get('id');
+        var card=document.createElement('div');
+        var row=document.getElementById('row');
+        row.style.display="flex"
+        row.style.flexDirection="column"
+        row.style.justifyContent="center"
+        row.style.alignItems="center"
+        try{
+            const response=await fetch("./foods.json");
+            const foodItems=await response.json();
+            const item=foodItems.find((food => food.id == id));
+            if(item){
+                card.classList.add('col-md-6', 'col-lg-4');
+                card.innerHTML=`<div class="card">
+                            <img src="${item.image_url}" alt="${item.name}" class="card-img-top" height="300px" width="400px">
+                            <div class="card-body">
+                                <h2 class="card-title">${item.name}</h5>
+                                <p class="card-text"><strong>Rating:</strong> ${item.rating}</p>
+                                <p class="card-text"><strong>Price:</strong> ${item.price}</p>
+                                <p class="card-text"><strong>Description:</strong>${item.description}</p>
+                            </div>
+                        </div> `;
+                // card.style.border="2px rgb(212, 211, 211) solid"
+                row.appendChild(card);
+            }
+            else{
+                row.innerHTML = `<p class="text-center text-danger">Item not found!</p>`;
+            }
+            
+        }
+        catch(error){
+            console.error('Error loading food items:', error);
+            row.innerHTML = `<p class="text-center text-danger">Item not found!</p>`;
+        }
+    }
+</script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+    crossorigin="anonymous"></script>
+</html>

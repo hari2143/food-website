@@ -1,0 +1,761 @@
+[
+    {
+        "id": 1,
+        "name": "Gongura Pachadi",
+        "ingredients": [
+            "Gongura leaves",
+            "Green chilies",
+            "Garlic",
+            "Tamarind",
+            "Salt"
+        ],
+        "ratings": 4.8,
+        "price": 150,
+        "image": "download (1).jpg",
+        "category": "Vegetarian",
+        "spiciness": "High",
+        "availability": true
+    },
+    {
+        "id": 2,
+        "name": "Andhra Chicken Curry",
+        "ingredients": [
+            "Chicken",
+            "Onions",
+            "Green chilies",
+            "Coriander",
+            "Spices"
+        ],
+        "ratings": 4.7,
+        "price": 250,
+        "image": "download.jpg",
+        "spiciness": "High",
+        "availability": true
+    },
+    {
+        "id": 3,
+        "name": "Pesarattu",
+        "ingredients": [
+            "Green gram",
+            "Ginger",
+            "Green chilies",
+            "Coriander",
+            "Salt"
+        ],
+        "ratings": 4.6,
+        "price": 100,
+        "image": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Pesarattu.jpg",
+        "category": "Vegetarian",
+        "spiciness": "Medium",
+        "availability": true
+    },
+    {
+        "id": 4,
+        "name": "Pulihora",
+        "ingredients": [
+            "Rice",
+            "Tamarind",
+            "Green chilies",
+            "Mustard seeds",
+            "Curry leaves"
+        ],
+        "ratings": 4.5,
+        "price": 120,
+        "image": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Pulihora.jpg",
+        "category": "Vegetarian",
+        "spiciness": "Medium",
+        "availability": true
+    },
+    {
+        "id": 5,
+        "name": "Royyala Vepudu (Prawn Fry)",
+        "ingredients": [
+            "Prawns",
+            "Onions",
+            "Garlic",
+            "Curry leaves",
+            "Spices"
+        ],
+        "ratings": 4.8,
+        "price": 300,
+        "image": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Prawn_Fry.jpg",
+        "category": "Non-Vegetarian",
+        "spiciness": "High",
+        "availability": false
+    },
+    {
+        "id": 6,
+        "name": "Special Dish 6",
+        "ingredients": [
+            "Ingredient 6A",
+            "Ingredient 6B",
+            "Ingredient 6C"
+        ],
+        "ratings": 4.1,
+        "price": 160,
+        "image": "https://via.placeholder.com/150?text=Dish+6",
+        "category": "Vegetarian",
+        "spiciness": "Medium",
+        "availability": true
+    },
+    {
+        "id": 7,
+        "name": "Special Dish 7",
+        "ingredients": [
+            "Ingredient 7A",
+            "Ingredient 7B",
+            "Ingredient 7C"
+        ],
+        "ratings": 4.2,
+        "price": 170,
+        "image": "https://via.placeholder.com/150?text=Dish+7",
+        "category": "Non-Vegetarian",
+        "spiciness": "High",
+        "availability": true
+    },
+    {
+        "id": 8,
+        "name": "Special Dish 8",
+        "ingredients": [
+            "Ingredient 8A",
+            "Ingredient 8B",
+            "Ingredient 8C"
+        ],
+        "ratings": 4.3,
+        "price": 180,
+        "image": "https://via.placeholder.com/150?text=Dish+8",
+        "category": "Vegetarian",
+        "spiciness": "High",
+        "availability": false
+    },
+    {
+        "id": 9,
+        "name": "Special Dish 9",
+        "ingredients": [
+            "Ingredient 9A",
+            "Ingredient 9B",
+            "Ingredient 9C"
+        ],
+        "ratings": 4.4,
+        "price": 190,
+        "image": "https://via.placeholder.com/150?text=Dish+9",
+        "category": "Non-Vegetarian",
+        "spiciness": "Medium",
+        "availability": true
+    },
+    {
+        "id": 10,
+        "name": "Special Dish 10",
+        "ingredients": [
+            "Ingredient 10A",
+            "Ingredient 10B",
+            "Ingredient 10C"
+        ],
+        "ratings": 4.0,
+        "price": 200,
+        "image": "https://via.placeholder.com/150?text=Dish+10",
+        "category": "Vegetarian",
+        "spiciness": "High",
+        "availability": true
+    },
+    {
+        "id": 11,
+        "name": "Special Dish 11",
+        "ingredients": [
+            "Ingredient 11A",
+            "Ingredient 11B",
+            "Ingredient 11C"
+        ],
+        "ratings": 4.1,
+        "price": 210,
+        "image": "https://via.placeholder.com/150?text=Dish+11",
+        "category": "Non-Vegetarian",
+        "spiciness": "High",
+        "availability": true
+    },
+    {
+        "id": 12,
+        "name": "Special Dish 12",
+        "ingredients": [
+            "Ingredient 12A",
+            "Ingredient 12B",
+            "Ingredient 12C"
+        ],
+        "ratings": 4.2,
+        "price": 220,
+        "image": "https://via.placeholder.com/150?text=Dish+12",
+        "category": "Vegetarian",
+        "spiciness": "Medium",
+        "availability": false
+    },
+    {
+        "id": 13,
+        "name": "Special Dish 13",
+        "ingredients": [
+            "Ingredient 13A",
+            "Ingredient 13B",
+            "Ingredient 13C"
+        ],
+        "ratings": 4.3,
+        "price": 230,
+        "image": "https://via.placeholder.com/150?text=Dish+13",
+        "category": "Non-Vegetarian",
+        "spiciness": "High",
+        "availability": true
+    },
+    {
+        "id": 14,
+        "name": "Special Dish 14",
+        "ingredients": [
+            "Ingredient 14A",
+            "Ingredient 14B",
+            "Ingredient 14C"
+        ],
+        "ratings": 4.4,
+        "price": 240,
+        "image": "https://via.placeholder.com/150?text=Dish+14",
+        "category": "Vegetarian",
+        "spiciness": "High",
+        "availability": true
+    },
+    {
+        "id": 15,
+        "name": "Special Dish 15",
+        "ingredients": [
+            "Ingredient 15A",
+            "Ingredient 15B",
+            "Ingredient 15C"
+        ],
+        "ratings": 4.0,
+        "price": 250,
+        "image": "https://via.placeholder.com/150?text=Dish+15",
+        "category": "Non-Vegetarian",
+        "spiciness": "Medium",
+        "availability": true
+    },
+    {
+        "id": 16,
+        "name": "Special Dish 16",
+        "ingredients": [
+            "Ingredient 16A",
+            "Ingredient 16B",
+            "Ingredient 16C"
+        ],
+        "ratings": 4.1,
+        "price": 260,
+        "image": "https://via.placeholder.com/150?text=Dish+16",
+        "category": "Vegetarian",
+        "spiciness": "High",
+        "availability": false
+    },
+    {
+        "id": 17,
+        "name": "Special Dish 17",
+        "ingredients": [
+            "Ingredient 17A",
+            "Ingredient 17B",
+            "Ingredient 17C"
+        ],
+        "ratings": 4.2,
+        "price": 270,
+        "image": "https://via.placeholder.com/150?text=Dish+17",
+        "category": "Non-Vegetarian",
+        "spiciness": "High",
+        "availability": true
+    },
+    {
+        "id": 18,
+        "name": "Special Dish 18",
+        "ingredients": [
+            "Ingredient 18A",
+            "Ingredient 18B",
+            "Ingredient 18C"
+        ],
+        "ratings": 4.3,
+        "price": 280,
+        "image": "https://via.placeholder.com/150?text=Dish+18",
+        "category": "Vegetarian",
+        "spiciness": "Medium",
+        "availability": true
+    },
+    {
+        "id": 19,
+        "name": "Special Dish 19",
+        "ingredients": [
+            "Ingredient 19A",
+            "Ingredient 19B",
+            "Ingredient 19C"
+        ],
+        "ratings": 4.4,
+        "price": 290,
+        "image": "https://via.placeholder.com/150?text=Dish+19",
+        "category": "Non-Vegetarian",
+        "spiciness": "High",
+        "availability": true
+    },
+    {
+        "id": 20,
+        "name": "Special Dish 20",
+        "ingredients": [
+            "Ingredient 20A",
+            "Ingredient 20B",
+            "Ingredient 20C"
+        ],
+        "ratings": 4.0,
+        "price": 300,
+        "image": "https://via.placeholder.com/150?text=Dish+20",
+        "category": "Vegetarian",
+        "spiciness": "High",
+        "availability": false
+    },
+    {
+        "id": 21,
+        "name": "Special Dish 21",
+        "ingredients": [
+            "Ingredient 21A",
+            "Ingredient 21B",
+            "Ingredient 21C"
+        ],
+        "ratings": 4.1,
+        "price": 310,
+        "image": "https://via.placeholder.com/150?text=Dish+21",
+        "category": "Non-Vegetarian",
+        "spiciness": "Medium",
+        "availability": true
+    },
+    {
+        "id": 22,
+        "name": "Special Dish 22",
+        "ingredients": [
+            "Ingredient 22A",
+            "Ingredient 22B",
+            "Ingredient 22C"
+        ],
+        "ratings": 4.2,
+        "price": 320,
+        "image": "https://via.placeholder.com/150?text=Dish+22",
+        "category": "Vegetarian",
+        "spiciness": "High",
+        "availability": true
+    },
+    {
+        "id": 23,
+        "name": "Special Dish 23",
+        "ingredients": [
+            "Ingredient 23A",
+            "Ingredient 23B",
+            "Ingredient 23C"
+        ],
+        "ratings": 4.3,
+        "price": 330,
+        "image": "https://via.placeholder.com/150?text=Dish+23",
+        "category": "Non-Vegetarian",
+        "spiciness": "High",
+        "availability": true
+    },
+    {
+        "id": 24,
+        "name": "Special Dish 24",
+        "ingredients": [
+            "Ingredient 24A",
+            "Ingredient 24B",
+            "Ingredient 24C"
+        ],
+        "ratings": 4.4,
+        "price": 340,
+        "image": "https://via.placeholder.com/150?text=Dish+24",
+        "category": "Vegetarian",
+        "spiciness": "Medium",
+        "availability": false
+    },
+    {
+        "id": 25,
+        "name": "Special Dish 25",
+        "ingredients": [
+            "Ingredient 25A",
+            "Ingredient 25B",
+            "Ingredient 25C"
+        ],
+        "ratings": 4.0,
+        "price": 350,
+        "image": "https://via.placeholder.com/150?text=Dish+25",
+        "category": "Non-Vegetarian",
+        "spiciness": "High",
+        "availability": true
+    },
+    {
+        "id": 26,
+        "name": "Special Dish 26",
+        "ingredients": [
+            "Ingredient 26A",
+            "Ingredient 26B",
+            "Ingredient 26C"
+        ],
+        "ratings": 4.1,
+        "price": 360,
+        "image": "https://via.placeholder.com/150?text=Dish+26",
+        "category": "Vegetarian",
+        "spiciness": "High",
+        "availability": true
+    },
+    {
+        "id": 27,
+        "name": "Special Dish 27",
+        "ingredients": [
+            "Ingredient 27A",
+            "Ingredient 27B",
+            "Ingredient 27C"
+        ],
+        "ratings": 4.2,
+        "price": 370,
+        "image": "https://via.placeholder.com/150?text=Dish+27",
+        "category": "Non-Vegetarian",
+        "spiciness": "Medium",
+        "availability": true
+    },
+    {
+        "id": 28,
+        "name": "Special Dish 28",
+        "ingredients": [
+            "Ingredient 28A",
+            "Ingredient 28B",
+            "Ingredient 28C"
+        ],
+        "ratings": 4.3,
+        "price": 380,
+        "image": "https://via.placeholder.com/150?text=Dish+28",
+        "category": "Vegetarian",
+        "spiciness": "High",
+        "availability": false
+    },
+    {
+        "id": 29,
+        "name": "Special Dish 29",
+        "ingredients": [
+            "Ingredient 29A",
+            "Ingredient 29B",
+            "Ingredient 29C"
+        ],
+        "ratings": 4.4,
+        "price": 390,
+        "image": "https://via.placeholder.com/150?text=Dish+29",
+        "category": "Non-Vegetarian",
+        "spiciness": "High",
+        "availability": true
+    },
+    {
+        "id": 30,
+        "name": "Special Dish 30",
+        "ingredients": [
+            "Ingredient 30A",
+            "Ingredient 30B",
+            "Ingredient 30C"
+        ],
+        "ratings": 4.0,
+        "price": 400,
+        "image": "https://via.placeholder.com/150?text=Dish+30",
+        "category": "Vegetarian",
+        "spiciness": "Medium",
+        "availability": true
+    },
+    {
+        "id": 31,
+        "name": "Special Dish 31",
+        "ingredients": [
+            "Ingredient 31A",
+            "Ingredient 31B",
+            "Ingredient 31C"
+        ],
+        "ratings": 4.1,
+        "price": 410,
+        "image": "https://via.placeholder.com/150?text=Dish+31",
+        "category": "Non-Vegetarian",
+        "spiciness": "High",
+        "availability": true
+    },
+    {
+        "id": 32,
+        "name": "Special Dish 32",
+        "ingredients": [
+            "Ingredient 32A",
+            "Ingredient 32B",
+            "Ingredient 32C"
+        ],
+        "ratings": 4.2,
+        "price": 420,
+        "image": "https://via.placeholder.com/150?text=Dish+32",
+        "category": "Vegetarian",
+        "spiciness": "High",
+        "availability": false
+    },
+    {
+        "id": 33,
+        "name": "Special Dish 33",
+        "ingredients": [
+            "Ingredient 33A",
+            "Ingredient 33B",
+            "Ingredient 33C"
+        ],
+        "ratings": 4.3,
+        "price": 430,
+        "image": "https://via.placeholder.com/150?text=Dish+33",
+        "category": "Non-Vegetarian",
+        "spiciness": "Medium",
+        "availability": true
+    },
+    {
+        "id": 34,
+        "name": "Special Dish 34",
+        "ingredients": [
+            "Ingredient 34A",
+            "Ingredient 34B",
+            "Ingredient 34C"
+        ],
+        "ratings": 4.4,
+        "price": 440,
+        "image": "https://via.placeholder.com/150?text=Dish+34",
+        "category": "Vegetarian",
+        "spiciness": "High",
+        "availability": true
+    },
+    {
+        "id": 35,
+        "name": "Special Dish 35",
+        "ingredients": [
+            "Ingredient 35A",
+            "Ingredient 35B",
+            "Ingredient 35C"
+        ],
+        "ratings": 4.0,
+        "price": 450,
+        "image": "https://via.placeholder.com/150?text=Dish+35",
+        "category": "Non-Vegetarian",
+        "spiciness": "High",
+        "availability": true
+    },
+    {
+        "id": 36,
+        "name": "Special Dish 36",
+        "ingredients": [
+            "Ingredient 36A",
+            "Ingredient 36B",
+            "Ingredient 36C"
+        ],
+        "ratings": 4.1,
+        "price": 460,
+        "image": "https://via.placeholder.com/150?text=Dish+36",
+        "category": "Vegetarian",
+        "spiciness": "Medium",
+        "availability": false
+    },
+    {
+        "id": 37,
+        "name": "Special Dish 37",
+        "ingredients": [
+            "Ingredient 37A",
+            "Ingredient 37B",
+            "Ingredient 37C"
+        ],
+        "ratings": 4.2,
+        "price": 470,
+        "image": "https://via.placeholder.com/150?text=Dish+37",
+        "category": "Non-Vegetarian",
+        "spiciness": "High",
+        "availability": true
+    },
+    {
+        "id": 38,
+        "name": "Special Dish 38",
+        "ingredients": [
+            "Ingredient 38A",
+            "Ingredient 38B",
+            "Ingredient 38C"
+        ],
+        "ratings": 4.3,
+        "price": 480,
+        "image": "https://via.placeholder.com/150?text=Dish+38",
+        "category": "Vegetarian",
+        "spiciness": "High",
+        "availability": true
+    },
+    {
+        "id": 39,
+        "name": "Special Dish 39",
+        "ingredients": [
+            "Ingredient 39A",
+            "Ingredient 39B",
+            "Ingredient 39C"
+        ],
+        "ratings": 4.4,
+        "price": 490,
+        "image": "https://via.placeholder.com/150?text=Dish+39",
+        "category": "Non-Vegetarian",
+        "spiciness": "Medium",
+        "availability": true
+    },
+    {
+        "id": 40,
+        "name": "Special Dish 40",
+        "ingredients": [
+            "Ingredient 40A",
+            "Ingredient 40B",
+            "Ingredient 40C"
+        ],
+        "ratings": 4.0,
+        "price": 500,
+        "image": "https://via.placeholder.com/150?text=Dish+40",
+        "category": "Vegetarian",
+        "spiciness": "High",
+        "availability": false
+    },
+    {
+        "id": 41,
+        "name": "Special Dish 41",
+        "ingredients": [
+            "Ingredient 41A",
+            "Ingredient 41B",
+            "Ingredient 41C"
+        ],
+        "ratings": 4.1,
+        "price": 510,
+        "image": "https://via.placeholder.com/150?text=Dish+41",
+        "category": "Non-Vegetarian",
+        "spiciness": "High",
+        "availability": true
+    },
+    {
+        "id": 42,
+        "name": "Special Dish 42",
+        "ingredients": [
+            "Ingredient 42A",
+            "Ingredient 42B",
+            "Ingredient 42C"
+        ],
+        "ratings": 4.2,
+        "price": 520,
+        "image": "https://via.placeholder.com/150?text=Dish+42",
+        "category": "Vegetarian",
+        "spiciness": "Medium",
+        "availability": true
+    },
+    {
+        "id": 43,
+        "name": "Special Dish 43",
+        "ingredients": [
+            "Ingredient 43A",
+            "Ingredient 43B",
+            "Ingredient 43C"
+        ],
+        "ratings": 4.3,
+        "price": 530,
+        "image": "https://via.placeholder.com/150?text=Dish+43",
+        "category": "Non-Vegetarian",
+        "spiciness": "High",
+        "availability": true
+    },
+    {
+        "id": 44,
+        "name": "Special Dish 44",
+        "ingredients": [
+            "Ingredient 44A",
+            "Ingredient 44B",
+            "Ingredient 44C"
+        ],
+        "ratings": 4.4,
+        "price": 540,
+        "image": "https://via.placeholder.com/150?text=Dish+44",
+        "category": "Vegetarian",
+        "spiciness": "High",
+        "availability": false
+    },
+    {
+        "id": 45,
+        "name": "Special Dish 45",
+        "ingredients": [
+            "Ingredient 45A",
+            "Ingredient 45B",
+            "Ingredient 45C"
+        ],
+        "ratings": 4.0,
+        "price": 550,
+        "image": "https://via.placeholder.com/150?text=Dish+45",
+        "category": "Non-Vegetarian",
+        "spiciness": "Medium",
+        "availability": true
+    },
+    {
+        "id": 46,
+        "name": "Special Dish 46",
+        "ingredients": [
+            "Ingredient 46A",
+            "Ingredient 46B",
+            "Ingredient 46C"
+        ],
+        "ratings": 4.1,
+        "price": 560,
+        "image": "https://via.placeholder.com/150?text=Dish+46",
+        "category": "Vegetarian",
+        "spiciness": "High",
+        "availability": true
+    },
+    {
+        "id": 47,
+        "name": "Special Dish 47",
+        "ingredients": [
+            "Ingredient 47A",
+            "Ingredient 47B",
+            "Ingredient 47C"
+        ],
+        "ratings": 4.2,
+        "price": 570,
+        "image": "https://via.placeholder.com/150?text=Dish+47",
+        "category": "Non-Vegetarian",
+        "spiciness": "High",
+        "availability": true
+    },
+    {
+        "id": 48,
+        "name": "Special Dish 48",
+        "ingredients": [
+            "Ingredient 48A",
+            "Ingredient 48B",
+            "Ingredient 48C"
+        ],
+        "ratings": 4.3,
+        "price": 580,
+        "image": "https://via.placeholder.com/150?text=Dish+48",
+        "category": "Vegetarian",
+        "spiciness": "Medium",
+        "availability": false
+    },
+    {
+        "id": 49,
+        "name": "Special Dish 49",
+        "ingredients": [
+            "Ingredient 49A",
+            "Ingredient 49B",
+            "Ingredient 49C"
+        ],
+        "ratings": 4.4,
+        "price": 590,
+        "image": "https://via.placeholder.com/150?text=Dish+49",
+        "category": "Non-Vegetarian",
+        "spiciness": "High",
+        "availability": true
+    },
+    {
+        "id": 50,
+        "name": "Special Dish 50",
+        "ingredients": [
+            "Ingredient 50A",
+            "Ingredient 50B",
+            "Ingredient 50C"
+        ],
+        "ratings": 4.0,
+        "price": 600,
+        "image": "https://via.placeholder.com/150?text=Dish+50",
+        "category": "Vegetarian",
+        "spiciness": "High",
+        "availability": true
+    }
+]
